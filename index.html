@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-Poppins: "Poppins", sans-seriff;
+        --font-Raleway: "Raleway", sans-seriff;
+        --color-bookmark-purple: #242a45;
+        --color-bookmark-red: #fa5959;
+        --color-bookmark-blue: #5267df;
+        --color-bookmark-grey: #9194a2;
+        --color-bookmark-white: #f7f7f7;
+        }
+
+      @utility container{
+         center:true;
+         padding:1rem;
+         screens:{
+          lg:"1124px",
+          xl:"1124px",
+          2xl:"1124px"
+         }
+      }
+    </style>
+    <link
+      rel="shortcut icon"
+      href="https://cdn-icons-png.flaticon.com/512/3031/3031121.png"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="font-Poppins">
+    <!-- header / navigation part -->
+    <header>
+      <nav class="container flex items-center py-4 mt-4 sm:mt-12">
+        <div class="py-1">
+          <img src="assests/logo-bookmark.svg" alt="logo" />
+        </div>
+        <ul
+          class="hidden sm:flex flex-1 justify-end items-center gap-12 text-bookmark-purple uppercase text-md"
+        >
+          <li class="cursor-pointer">Features</li>
+          <li class="cursor-pointer">Pricing</li>
+          <li class="cursor-pointer">Contact</li>
+          <button
+            type="button"
+            class="bg-bookmark-red text-white rounded-md px-7 py-3 uppercase"
+          >
+            Login
+          </button>
+        </ul>
+        <div class="flex sm:hidden flex-1 justify-end">
+          <i class="text-2xl fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+    <!-- hero section -->
+    <section class="relative">
+      <!-- hero section common div -->
+      <div
+        class="container flex flex-col-reverse lg:flex-row items-center gap-12 mt-14 lg:mt-28"
+      >
+        <!-- content part left side -->
+        <div class="flex flex-1 flex-col items-center lg:items-start">
+          <h2
+            class="text-bookmark-purple font-Raleway text-3xl md:text-4xl lg:text-5xl text-center lg:text-left mb-6"
+          >
+            A simple Bookmark Manager
+          </h2>
+          <p class="text-bookmark-grey text-lg text-center lg:text-left mb-6">
+            Bookmarks Extension for Google is a minimal, clean Chrome Extension
+            for Google Bookmarks. Open a new browser tab and see your sites load
+            instantly. Try it for free.
+          </p>
+          <!-- button part -->
+          <div class="flex justify-center flex-wrap gap-6">
+            <button
+              type="button"
+              class="shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              Get it on chrome
+            </button>
+            <button
+              type="button"
+              class="shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-white text-black hover:bg-bookmark-blue hover:text-white"
+            >
+              Get it on firefox
+            </button>
+          </div>
+        </div>
+        <!-- content/ image part right side -->
+        <div class="flex justify-center flex-1 mb-8 md:mb-14 lg:mb-0 z-10">
+          <img
+            class="w-5/6 h-5/6 sm:w-3/4 sm:h-3/4 md:w-full md:h-full"
+            src="assests/hero-bg.png"
+            alt="hero"
+          />
+        </div>
+      </div>
+      <!-- background rectangle part -->
+      <div
+        class="hidden lg:block overflow-hidden bg-bookmark-blue rounded-l-full absolute h-96 w-2/4 top-52 right-0"
+      ></div>
+    </section>
+    <!-- Features part -->
+    <section class="bg-bookmark-white py-20 mt-20 lg:mt-50">
+      <!-- heading & features Intro -->
+      <div class="sm:w-3/4 lg:w-5/12 mx-auto px-2">
+        <h1 class="text-4xl text-center text-bookmark-purple">Features</h1>
+        <p class="text-center text-bookmark-grey mt-4">
+          Our aim is to make it quick and easy for you to access your favourite
+          websites. Your bookmarks sync between your devices so you can access
+          them on the go.
+        </p>
+      </div>
+      <!-- features base div -->
+      <div class="relative mt-20 lg:mt-24">
+        <!-- feature1 -->
+        <div
+          class="container flex flex-col lg:flex-row items-center justify-center gap-x-24"
+        >
+          <!-- image -->
+          <div class="flex flex-1 justify-center z-10 mb-10 lg:mb-0">
+            <img
+              class="w-5/6 h-5/6 sm:w-3/4 sm:h-3/4 md:w-full md:h-full"
+              src="assests/illustration-features-tab-1.png"
+              alt="features"
+            />
+          </div>
+          <!-- content -->
+          <div class="flex flex-1 flex-col items-center lg:items-start">
+            <h1 class="text-3xl text-bookmark-purple">Bookmark in one click</h1>
+            <p
+              class="text-bookmark-grey my-4 text-center lg:text-left sm:w-3/4 lg:w-full"
+            >
+              Organize your bookmarks however you like. Our simple drag-and-drop
+              interface gives you complete control over how you manage your
+              favourite sites.
+            </p>
+            <button
+              type="button"
+              class="shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              More Info
+            </button>
+          </div>
+        </div>
+        <!-- rounded rectangle background -->
+        <div
+          class="hidden lg:block overflow-hidden bg-bookmark-blue rounded-r-full absolute h-80 w-2/4 -bottom-24 -left-36"
+        ></div>
+      </div>
+      <!-- feature 1 ends -->
+      <div class="relative mt-20 lg:mt-52">
+        <!-- feature2 -->
+        <div
+          class="container flex flex-col lg:flex-row-reverse items-center justify-center gap-x-24"
+        >
+          <!-- image -->
+          <div class="flex flex-1 justify-center z-10 mb-10 lg:mb-0">
+            <img
+              class="w-5/6 h-5/6 sm:w-3/4 sm:h-3/4 md:w-full md:h-full"
+              src="assests/illustration-features-tab-2.png"
+              alt="features"
+            />
+          </div>
+          <!-- content -->
+          <div class="flex flex-1 flex-col items-center lg:items-start">
+            <h1 class="text-3xl text-bookmark-purple">Intelligent search</h1>
+            <p
+              class="text-bookmark-grey my-4 text-center lg:text-left sm:w-3/4 lg:w-full"
+            >
+              Our powerful search feature will help you find saved sites in no
+              time at all. No need to crawl through all of your bookmarks.
+            </p>
+            <button
+              type="button"
+              class="shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              More Info
+            </button>
+          </div>
+        </div>
+        <!-- rounded rectangle background -->
+        <div
+         class="hidden lg:block overflow-hidden bg-bookmark-blue rounded-l-full absolute h-96 w-2/4 top-60 right-0"
+        ></div>
+      </div>
+      <!-- feature 2 ends -->
+      <div class="relative mt-20 lg:mt-24">
+        <!-- feature3 -->
+        <div
+          class="container flex flex-col lg:flex-row items-center justify-center gap-x-24"
+        >
+          <!-- image -->
+          <div class="flex flex-1 justify-center z-10 mb-10 lg:mb-0">
+            <img
+              class="w-5/6 h-5/6 sm:w-3/4 sm:h-3/4 md:w-full md:h-full"
+              src="assests/illustration-features-tab-3.png"
+              alt="features"
+            />
+          </div>
+          <!-- content -->
+          <div class="flex flex-1 flex-col items-center lg:items-start lg:mt-10">
+            <h1 class="text-3xl text-bookmark-purple">Share your bookmarks</h1>
+            <p
+              class="text-bookmark-grey my-4 text-center lg:text-left sm:w-3/4 lg:w-full"
+            >
+              Easily share your bookmarks and collections with others. Create a
+              shareable link that you can send at the click of a button.
+            </p>
+            <button
+              type="button"
+              class="shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              More Info
+            </button>
+          </div>
+        </div>
+        <!-- rounded rectangle background -->
+        <div
+          class="hidden lg:block overflow-hidden bg-bookmark-blue rounded-r-full absolute h-80 w-2/4 -bottom-24 -left-36"
+        ></div>
+      </div>
+      <!-- feature 3 ends -->
+    </section>
+    <!-- Extensions part -->
+    <!-- content part -->
+    <section class="py-20 mt-20">
+      <div class="sm:w-3/4 lg:w-5/12 px-2 mx-auto">
+        <h1 class="text-3xl text-center text-bookmark-purple">
+          Download the Extension
+        </h1>
+        <p class="text-center text-bookmark-grey mt-4">
+          We've got more browsers in the pipeline.Please do let us know if
+          you've got a favourite you'd like us to prioritize.
+        </p>
+      </div>
+      <!-- cards part -->
+      <div
+        class="container grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16 max-w-screen-lg mt-16"
+      >
+        <!-- card1 starts -->
+        <div class="flex flex-col rounded-md shadow-lg lg:mb-16">
+          <!-- card1 first part -->
+          <div class="p-6 flex flex-col items-center">
+            <img src="assests/logo-chrome.svg" alt="chrome" />
+            <h3 class="mt-5 mb-2 text-bookmark-purple text-lg">
+              Add to Chrome
+            </h3>
+            <p class="text-bookmark-grey font-light mb-2">Minimum Version 32</p>
+          </div>
+          <!-- card1 second part -->
+          <hr class="border-b border-bookmark-white" />
+          <div class="flex p-6">
+            <button
+              type="button"
+              class="flex-1 shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              Add & Install Extension
+            </button>
+          </div>
+        </div>
+        <!-- card1 ends -->
+        <!-- card2 starts -->
+        <div class="flex flex-col rounded-md shadow-lg lg:my-8">
+          <!-- card2 first part -->
+          <div class="p-6 flex flex-col items-center">
+            <img src="assests/logo-firefox.svg" alt="firefox" />
+            <h3 class="mt-5 mb-2 text-bookmark-purple text-lg">
+              Add to FireFox
+            </h3>
+            <p class="text-bookmark-grey font-light mb-2">Minimum Version 32</p>
+          </div>
+          <!-- card2 second part -->
+          <hr class="border-b border-bookmark-white" />
+          <div class="flex p-6">
+            <button
+              type="button"
+              class="flex-1 shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              Add & Install Extension
+            </button>
+          </div>
+        </div>
+        <!-- card2 ends -->
+        <!-- card3 starts -->
+        <div class="flex flex-col rounded-md shadow-lg lg:mt-16">
+          <!-- card3 first part -->
+          <div class="p-6 flex flex-col items-center">
+            <img src="assests/logo-opera.svg" alt="opera" />
+            <h3 class="mt-5 mb-2 text-bookmark-purple text-lg">Add to Opera</h3>
+            <p class="text-bookmark-grey font-light mb-2">Minimum Version 32</p>
+          </div>
+          <!-- card3 second part -->
+          <hr class="border-b border-bookmark-white" />
+          <div class="flex p-6">
+            <button
+              type="button"
+              class="flex-1 shadow-md py-3 px-6 rounded-md transition duration-300 bg-bookmark-blue text-white hover:bg-white hover:text-black"
+            >
+              Add & Install Extension
+            </button>
+          </div>
+        </div>
+        <!-- card3 ends -->
+      </div>
+    </section>
+    <!-- FAQ part -->
+    <section class="bg-bookmark-white py-20">
+      <!-- base div -->
+      <div class="container">
+        <!-- Header part starts -->
+        <div class="sm:w-3/4 lg:w-5/12 mx-auto px-2">
+          <h1 class="text-3xl text-center text-bookmark-purple">
+            Frequently Asked Questions
+          </h1>
+          <p class="text-center text-bookmark-grey mt-4">
+            Here are some of our FAQs. If you have any other questions you'd lik
+            answered please feel free to reach out us.
+          </p>
+        </div>
+        <!-- Header part Ends -->
+        <!-- FAQ Items part start -->
+        <div class="flex flex-col sm:w-3/4 lg:w-5/12 mx-auto mt-12">
+          <!-- FAQ Item 1  start -->
+          <div class="flex items-center border-b py-4">
+            <span class="flex-1">What is a Bookmark?</span>
+            <i class="fas fa-chevron-down text-bookmark-purple"></i>
+          </div>
+          <!-- FAQ Item 1 Ends -->
+          <!-- FAQ Item 2  start -->
+          <div class="flex items-center border-b py-4">
+            <span class="flex-1">How Can I Request a new Browser?</span>
+            <i class="fas fa-chevron-down text-bookmark-purple"></i>
+          </div>
+          <!-- FAQ Item 2 Ends -->
+          <!-- FAQ Item 3  start -->
+          <div class="flex items-center border-b py-4">
+            <span class="flex-1">Is there a Mobile-App ?</span>
+            <i class="fas fa-chevron-down text-bookmark-purple"></i>
+          </div>
+          <!-- FAQ Item 3 Ends -->
+          <!-- FAQ Item 4  start -->
+          <div class="flex items-center border-b py-4">
+            <span class="flex-1">What About Chromium Browsers?</span>
+            <i class="fas fa-chevron-down text-bookmark-purple"></i>
+          </div>
+          <!-- FAQ Item 4 Ends -->
+        </div>
+      </div>
+    </section>
+
+    <!-- contact us part starts-->
+    <section class="bg-bookmark-blue text-white py-20">
+      <div class="container">
+        <div class="sm:w-3/4 lg:w-5/12 mx-auto">
+          <p class="font-light uppercase text-center mb-8">
+            50,000+ Users Already Joined
+          </p>
+          <h1 class="text-3xl text-center">
+            Stay Up-To-Date with what We're Doing
+          </h1>
+          <div class="flex flex-col sm:flex-row gap-6 mt-10">
+            <input
+              type="text"
+              placeholder="Enter Your Email Address"
+              class="focus:outline-none text-black flex-1 px-3 py-3 rounded-md bg-white"
+            />
+            <button
+              type="button"
+              class="shadow-md px-6 py-3 rounded-md transition duration-300 bg-bookmark-red text-white hover:bg-white hover:text-black"
+            >
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact us part Ends-->
+
+    <!-- footer part starts -->
+     <footer class="bg-bookmark-purple py-8">
+    <div class="container flex flex-col md:flex-row items-center">
+      <!-- nav links starts -->
+       <div class="flex flex-1 flex-wrap items-center justify-center md:justify-start gap-12">
+        <img src="assests/logo-bookmark-white.png" alt="logo">
+        <ul class="flex text-white uppercase gap-12 text-xs">
+          <li class="cursor-pointer">Features</li>
+          <li class="cursor-pointer">Pricing</li>
+          <li class="cursor-pointer">Contact</li>
+        </ul>
+       </div>
+        <!-- nav links Ends -->
+         <!-- social links starts -->
+          <div class="flex gap-10 mt-12 md:mt-0">
+            <li class="list-none cursor-pointer">
+              <i class="fab fa-facebook-square text-white text-2xl"></i>
+            </li>
+            <li class="list-none cursor-pointer">
+              <i class="fab fa-twitter text-white text-2xl"></i>
+            </li>
+            <li class="list-none cursor-pointer">
+              <i class="fab fa-instagram text-white text-2xl"></i>
+            </li>
+            <li class="list-none cursor-pointer">
+              <i class="fab fa-github text-white text-2xl"></i>
+            </li>
+            <li class="list-none cursor-pointer">
+              <i class="fab fa-linkedin text-white text-2xl"></i>
+            </li>
+          </div>
+    </div>
+     </footer>
+         <!-- footer part Ends -->
+  </body>
+</html>
